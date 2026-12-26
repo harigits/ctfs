@@ -1,0 +1,2 @@
+Initial Temperature: 0x1337
+Encrypted Yield: ac0b2aa6c79c07ec7bb50af1e65374e0c367420542e596921950a0a14ea7343736d8798f2bc5a45ab6
